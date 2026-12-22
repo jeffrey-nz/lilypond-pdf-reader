@@ -24,7 +24,7 @@ It is for two jobs:
 
 It reads pitch, not rhythm. See [What is read](#what-is-read-and-what-is-not).
 
-One dependency, [pypdf](https://pypi.org/project/pypdf/). Python 3.9+.
+One dependency, [pypdf](https://pypi.org/project/pypdf/). Python 3.10+.
 
 ## Which PDFs
 
